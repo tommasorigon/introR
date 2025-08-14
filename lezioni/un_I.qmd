@@ -84,7 +84,7 @@ L'**algoritmo di Metropolis**, sviluppato in quegli anni, è tutt'oggi
 ampiamente usato. Purtroppo è prematuro presentarlo in questo corso: lo
 vedrete più avanti!
 
-### Approfondimento
+#### Approfondimento
 
 -   Hitchcock (2003). A history of the Metropolis-Hastings algorithm.
     *The American Statistician* **57**(4), 254--257.

@@ -4,6 +4,8 @@ subtitle: 'Esame 19 Novembre 2021'
 author: "[Tommaso Rigon]{.orange}"
 institute: "_Università degli Studi di Milano-Bicocca_"
 lang: it
+page-layout: full
+reference-location: margin
 execute:
   cache: false
 format:
@@ -11,7 +13,7 @@ format:
     html-math-method: katex
     echo: true
     callout-appearance: minimal
-    theme: [cosmo, ../template.css]
+    theme: [simplex, ../template.css]
     toc: true
     toc-title: Table of contents
     embed-resources: false

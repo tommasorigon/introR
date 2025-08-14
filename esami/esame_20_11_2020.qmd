@@ -1,14 +1,34 @@
 ---
 title: "R per l'analisi statistica multivariata"
-subtitle: 'Esame 20 Novembre 2020'
-output: 
-  prettydoc::html_pretty:
-    theme: cayman
-    highlight: github
-    math: katex
+author: "[Tommaso Rigon]{.orange}"
+institute: "_Università degli Studi di Milano-Bicocca_"
+lang: it
+page-layout: full
+reference-location: margin
+execute:
+  cache: false
+format:
+  html:
+    html-math-method: katex
+    echo: true
+    callout-appearance: minimal
+    theme: [simplex, ../template.css]
+    toc: true
+    toc-title: Table of contents
+    embed-resources: false
+    code-line-numbers: false
+    smooth-scroll: true
+    code-fold: false
+    code-summary: "Show the code"
+    fig-dpi: 200
+    highlight-style: github
+editor: 
+  markdown: 
+    wrap: 72
 editor_options: 
   chunk_output_type: console
 ---
+
 
 ```{r startup, include = FALSE, message = FALSE, warning = FALSE}
 knitr::opts_chunk$set(echo = T, eval = T, message = F, warning = F, error = F, comment = NA, cache = F, include = T, R.options = list(width = 220))
