@@ -2,17 +2,15 @@
 title: "R per l'analisi statistica multivariata"
 subtitle: "CdL in Scienze Statistiche ed Economiche, Università Milano-Bicocca"
 lang: it
-author:
-  name: Tommaso Rigon
-  affiliation: DEMS
+page-layout: full
 execute:
-  cache: true
+  cache: false
 format:
   html:
     html-math-method: katex
     echo: true
     callout-appearance: minimal
-    theme: [cosmo, template.css]
+    theme: [simplex, template.css]
     toc: true
     toc-title: Table of contents
     embed-resources: false
@@ -33,7 +31,7 @@ Il materiale didattico di questo sito [rimarrà online]{.blue} a tempo indefinit
 
 ## Materiale didattico
 
-### Il software R
+#### Il software R
 
 -   **R** è un software **open source** ed è possibile scaricarlo al
     link <https://cloud.r-project.org>.
@@ -45,7 +43,7 @@ Il materiale didattico di questo sito [rimarrà online]{.blue} a tempo indefinit
 -   La documentazione del software **R** è parte integrante del
     materiale didattico.
 
-### Testi di riferimento
+#### Testi di riferimento
 
 -   Albert, J. & M. Rizzo (2012). [*R by
     Example*](https://link.springer.com/content/pdf/10.1007%2F978-1-4614-1365-3.pdf).
@@ -55,7 +53,7 @@ Il materiale didattico di questo sito [rimarrà online]{.blue} a tempo indefinit
     R*](https://link.springer.com/content/pdf/10.1007%2F978-1-4419-1576-4.pdf).
     Springer
 
-### Testi di consultazione
+#### Testi di consultazione
 
 -   Il materiale didattico aggiuntivo fornito su questa pagina web.
 -   Adler, J. (2012). *R in a nutshell*. O'Reilly.
@@ -64,7 +62,7 @@ Il materiale didattico di questo sito [rimarrà online]{.blue} a tempo indefinit
     Introduction to
     R*](https://cran.r-project.org/doc/manuals/r-release/R-intro.pdf).
 
-### Materiale didattico
+#### Materiale didattico
 
 La sigla **AR** corrisponde al libro di Albert & Rizzo. La sigla **RC**
 corrisponde al libro Robert & Casella.
