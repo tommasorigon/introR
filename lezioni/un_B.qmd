@@ -8,6 +8,8 @@ page-layout: full
 reference-location: margin
 execute:
   cache: false
+filters: 
+  - remove-pause.lua
 format:
   html:
     html-math-method: katex

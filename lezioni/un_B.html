@@ -210,14 +210,12 @@ Nota
 <pre><code>[1] "function"</code></pre>
 </div>
 </div>
-<p>. . .</p>
 <div class="cell">
 <div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">class</span>(log) <span class="co"># Secondo esempio</span></span></code><button title="Copia negli appunti" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] "function"</code></pre>
 </div>
 </div>
-<p>. . .</p>
 <p>È possibile quindi definire <strong>nuove funzioni</strong>, in aggiunta a quelle già esistenti.</p>
 <p>Una volta create, le funzioni possono essere usate proprio come tutte le altre.</p>
 </section>
@@ -231,7 +229,6 @@ Nota
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  out</span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copia negli appunti" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<p>. . .</p>
 <p>L’<strong>ultimo oggetto</strong> (in questo caso chiamato <code>out</code>) viene restituito come risultato:</p>
 <div class="cell">
 <div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">cube</span>(<span class="dv">4</span>) <span class="co"># Calcola il cubo del valore 4</span></span></code><button title="Copia negli appunti" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -239,7 +236,6 @@ Nota
 <pre><code>[1] 64</code></pre>
 </div>
 </div>
-<p>. . .</p>
 <p>Possiamo alternativamente utilizzare anche il comando <code>return</code> per restituire il risultato:</p>
 <div class="cell">
 <div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>cube <span class="ot">&lt;-</span> <span class="cf">function</span>(x) {</span>
@@ -261,7 +257,6 @@ Nota
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>  out</span>
 <span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copia negli appunti" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<p>. . .</p>
 <p>Il valore predefinito per l’argomento <code>p</code> è il quadrato (<code>p = 2</code>), infatti:</p>
 <div class="cell">
 <div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">power</span>(<span class="at">x =</span> <span class="dv">4</span>) <span class="co"># Calcola il quadrato del valore 4</span></span></code><button title="Copia negli appunti" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -269,14 +264,12 @@ Nota
 <pre><code>[1] 16</code></pre>
 </div>
 </div>
-<p>. . .</p>
 <div class="cell">
 <div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">power</span>(<span class="dv">4</span>) <span class="co"># Sintassi alternativa: non è necessario specificare i nomi degli argomenti</span></span></code><button title="Copia negli appunti" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 16</code></pre>
 </div>
 </div>
-<p>. . .</p>
 <p>Tuttavia, possiamo selezionare una potenza diversa nel modo seguente:</p>
 <div class="cell">
 <div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="fu">power</span>(<span class="at">x =</span> <span class="dv">4</span>, <span class="at">p =</span> <span class="dv">3</span>) <span class="co"># Calcola il cubo del valore 4</span></span></code><button title="Copia negli appunti" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -293,7 +286,6 @@ Nota
 <h2 class="anchored" data-anchor-id="istruzioni-di-controllo-i">Istruzioni di controllo I</h2>
 <p>L’istruzione di controllo <code>if</code> consente di svolgere una determinata operazione solamente se una certa <strong>condizione</strong> è verificata (<code>TRUE</code> oppure <code>FALSE</code>).</p>
 <p>L’istruzione di controllo (facoltativa) <code>else</code> consente di svolgere un’<code>operazione alternativa</code> se la precedente condizione non è verificata.</p>
-<p>. . .</p>
 <p>Ad esempio, il seguente codice mostra a schermo (funzione <code>print</code>) una frase diversa a seconda che la condizione sia vera o falsa:</p>
 <div class="cell">
 <div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>condizione <span class="ot">&lt;-</span> pi<span class="sc">^</span><span class="dv">2</span> <span class="sc">&lt;</span> <span class="dv">10</span> <span class="co"># Valore booleano (in questo caso la condizione è TRUE)</span></span>
@@ -344,7 +336,6 @@ Nota
 <section id="cicli-while-e-for-i" class="level2">
 <h2 class="anchored" data-anchor-id="cicli-while-e-for-i">Cicli <code>while</code> e <code>for</code> I</h2>
 <p>I cicli <code>for</code> ed i cicli <code>while</code> ripetono l’operazione contenuta tra le parentesi graffe <code>{ }</code> fintanto che una determinata condizione non si è verificata.</p>
-<p>. . .</p>
 <p>Cominciamo con un semplice esempio relativo alla funzione <code>while</code>:</p>
 <div class="cell">
 <div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>i <span class="ot">&lt;-</span> <span class="dv">5</span> <span class="co"># Partiamo con i = 5</span></span>
@@ -377,7 +368,6 @@ Nota
 </div>
 </div>
 </div>
-<p>. . .</p>
 <p>Il codice seguente richiede l’interruzione forzata della sessione di <strong>R</strong> oppure, nella peggiore delle ipotesi, il riavvio del computer:</p>
 <div class="cell">
 <div class="sourceCode cell-code" id="cb28"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="co"># NON ESEGUIRE IL SEGUENTE CODICE!</span></span>
@@ -423,7 +413,6 @@ Nota
 d_{ij} = (x_i - x_j)^2, \qquad  i,j \in \{1,\dots,n\},
 </span> dove <span class="math inline">{\bf x} = (x_1,\dots,x_n)^\intercal</span> è un generico vettore in <span class="math inline">\mathbb{R}^n</span>.</p>
 <p>In altri termini, si definisca una funzione <code>distances(x)</code> che a partire da un generico vettore <code>x</code> restituisca una matrice <code>D</code>.</p>
-<p>. . .</p>
 <div class="callout callout-style-simple callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -488,7 +477,6 @@ Nota
 <li><p>la parola <code>fizzbuzz</code> se il numero è un multiplo sia di <span class="math inline">3</span> che di <span class="math inline">5</span>,</p></li>
 <li><p>il numero stesso altrimenti.</p></li>
 </ul>
-<p>. . .</p>
 <div class="callout callout-style-simple callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -550,7 +538,6 @@ Esercizio
 <div class="sourceCode cell-code" id="cb36"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(MASS) <span class="co"># Carica in memoria il pacchetto MASS</span></span>
 <span id="cb36-2"><a href="#cb36-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(knitr) <span class="co"># Carica in memoria il pacchetto knitr</span></span></code><button title="Copia negli appunti" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<p>. . .</p>
 <p>Se un pacchetto non è presente nel computer è necessario installarlo.</p>
 <p>Si può usare il comando seguente oppure usare la finestra “Packages” presente in RStudio.</p>
 <div class="cell">
